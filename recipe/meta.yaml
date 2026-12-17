@@ -1,5 +1,5 @@
 {% set name = "rmf" %}
-{% set version = "1.7.2" %}
+{% set version = "1.8.0" %}
 
 
 package:
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/salilab/rmf/archive/refs/tags/{{ version }}.tar.gz
-  sha256: 132599e2904e7533c433a3770dc0ceae25e989f7a4d9a0fbeda93623acfdba60
+  sha256: 1d4359529b460b0d0deedab38c8b439444e9a724eb8ba3fad55f8338cd903f99
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:

@@ -1,13 +1,17 @@
 c_compiler:
-- vs2022
+- vs
+c_compiler_version:
+- '2022'
 c_stdlib:
 - vs
 channel_sources:
-- conda-forge,conda-forge/label/python_rc
+- conda-forge
 channel_targets:
 - conda-forge main
 cxx_compiler:
-- vs2022
+- vs
+cxx_compiler_version:
+- '2022'
 hdf5:
 - 1.14.6
 libboost_devel:
@@ -24,6 +28,3 @@ swig_abi:
 - '5'
 target_platform:
 - win-64
-zip_keys:
-- - python
-  - channel_sources
